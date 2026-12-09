@@ -1,2 +1,2 @@
-My First GitHub Project
+My First GitHub Project - Main Branch
 This is my local repository.
