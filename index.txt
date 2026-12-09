@@ -1,2 +1,5 @@
-My First GitHub Project - Main Branch
+
+My First GitHub Project - Merge Conflict Resolved
 This is my local repository.
+This change is made in feature branch.
+Changes from main branch are also included.
